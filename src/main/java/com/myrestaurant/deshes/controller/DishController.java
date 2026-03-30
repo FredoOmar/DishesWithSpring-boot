@@ -34,7 +34,8 @@ public class DishController {
     ) {
         // Validate request body
         if (ingredients == null) {
-            return ResponseEntity.status(HttpStatus.BAD_REQUEST)
+            return ResponseEntity
+                    .status(HttpStatus.BAD_REQUEST)
                     .body("Request body is mandatory and must contain a list of ingredients.");
         }
 

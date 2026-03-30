@@ -5,11 +5,12 @@ import com.myrestaurant.deshes.entity.DishIngredient;
 import com.myrestaurant.deshes.entity.Ingredients;
 import com.myrestaurant.deshes.repository.DishRepository;
 import com.myrestaurant.deshes.repository.IngredientRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
-
+@Service
 public class DishService {
 
     private final DishRepository dishRepository;
